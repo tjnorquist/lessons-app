@@ -2,7 +2,7 @@
   "name": "Lessons",
   "short_name": "Lessons",
   "description": "A one-day-at-a-time tracker for building godly character.",
-  "id": "./",
+  "id": "./lessons-v2",
   "start_url": "./",
   "scope": "./",
   "display": "standalone",
